@@ -1,0 +1,26 @@
+# Ignore virtual environments
+.venv/
+.env
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+
+# uv lock files (keep uv.lock if you want it in git, else ignore it)
+# uv.lock
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
